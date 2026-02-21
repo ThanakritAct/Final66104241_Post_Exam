@@ -1,0 +1,3 @@
+@echo off
+echo Starting Flutter Web with Persistent Storage...
+flutter run -d chrome --web-port=8080 --web-browser-flag="--user-data-dir=chrome_data"
