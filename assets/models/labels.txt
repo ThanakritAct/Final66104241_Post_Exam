@@ -1,0 +1,4 @@
+0 Money
+1 Crowd
+2 Poster
+3 Goods
